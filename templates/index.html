@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Fake Profile Detection</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Fake Social Media Profile Detection</h2>
+
+<form action="/predict" method="post" onsubmit="return validateForm()">
+
+<input type="text" id="followers" name="followers" placeholder="Followers"><br>
+
+<input type="text" id="following" name="following" placeholder="Following"><br>
+
+<input type="text" id="posts" name="posts" placeholder="Posts"><br>
+
+<input type="text" id="private" name="private" placeholder="Private (0 or 1)"><br>
+
+<button type="submit">Check Profile</button>
+
+</form>
+
+<h3>{{ prediction_text }}</h3>
+
+</div>
+
+</body>
+</html>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
